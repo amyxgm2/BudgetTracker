@@ -1,0 +1,56 @@
+body {
+    font-family: sans-serif, 'Times New Roman', Times, serif;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.userInputContainer {
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    max-width: 600px;
+    box-shadow: 0 4px 8px;
+}
+
+.overviewContainer {
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    max-width: 600px;
+    box-shadow: 0 4px 8px;
+}
+
+input[type="text"] {
+    width: 250px;
+}
+
+input[type="number"] {
+    width: 150px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 1.5em;
+}
+
+.amount.income {
+    color: green;
+    font-weight: bold;
+}
+
+.amount.expense {
+    color: red;
+    font-weight: bold;
+}
+
+.sectionLabel {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
